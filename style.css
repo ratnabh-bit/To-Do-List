@@ -1,0 +1,30 @@
+body {
+    background-image: url("Gaming0_generated.jpg");
+    font-family: Arial, sans-serif;
+    max-width: 500px;
+    margin: 50px auto;  
+}     
+
+h1 {
+    text-align: center;
+    color: chartreuse;
+}
+h2 {
+    text-align: center;
+    color: chartreuse;
+}
+input {
+    padding: 8px;
+    width: 70%;
+}
+button {
+    padding: 8px;
+}
+li {
+    color:aliceblue;
+    margin-top: 15px;
+}
+li button {
+    margin-left: 10px;
+    align-items: end;
+}
